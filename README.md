@@ -109,19 +109,4 @@ npx expo start
 
 ---
 
-## 📸 Screenshots
 
-> Coming soon
-
----
-
-## 👨‍💻 Author
-
-**Abhishek Garg**
-- GitHub: [@AbhishekGarg9644](https://github.com/AbhishekGarg9644)
-
----
-
-## 📄 License
-
-This project is open source and available under the [MIT License](LICENSE).
